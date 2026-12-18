@@ -3,139 +3,179 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Digital Agency (Toxa) — Skandinaviya Minimalizmi & Brending Arxitekturasi</title>
+  <title>NUQTA (Toxa) — brending va qadoq dizayni studiyasi</title>
+  <meta name="description" content="NUQTA — Toshkentdagi kichik brending studiyasi: logotip, brend uslubi, qadoq dizayni. Hunarmandlar va mahalliy ishlab chiqaruvchilar bilan ishlaymiz.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <!-- Header -->
-  <header class="nordic-header">
-    <div class="container nav-row">
-      <a href="#" class="brand-nordic">
-        <span>AGENCY.</span><span class="sub-toxa">Toxa</span>
-      </a>
-
-      <nav class="nav">
-        <a href="#about">Falsafa</a>
-        <a href="#work">Ishlarimiz</a>
-        <a href="#audit">Brending Auditi</a>
-        <a href="#contact">Aloqa</a>
+  <header class="header">
+    <div class="container header-row">
+      <a href="#" class="logo">nuqta<span class="logo-dot">.</span><span class="logo-badge">Toxa</span></a>
+      <nav class="nav" id="nav">
+        <a href="#ishlar">Ishlar</a>
+        <a href="#qanday">Qanday ishlaymiz</a>
+        <a href="#test">Brend testi</a>
+        <a href="#aloqa">Aloqa</a>
       </nav>
-
-      <a href="#audit" class="btn btn-dark">Bepul Audit</a>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menyu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
     </div>
   </header>
 
-  <!-- Hero -->
-  <section class="nordic-hero">
-    <div class="container hero-content">
-      <span class="pre-title">Kreativ Strategiya & Brend Arxitekturasi</span>
-      <h1 class="hero-title">
-        Biz dadil g'oyalarni <br>
-        <em>global timsolga</em> aylantiramiz.
-      </h1>
-      <p class="hero-text">
-        Ortiqcha shovqinlarsiz, chuqur ma'no va mukammal estetika. Biz arxitektura, lyuks moda va zamonaviy texnologiya brendlari uchun abadiy qiymatga ega raqamli muhitlarni loyihalashtiramiz.
-      </p>
-      <div class="hero-actions">
-        <a href="#work" class="btn btn-dark btn-lg">Tanlangan Loyihalar</a>
-        <a href="#audit" class="btn btn-outline btn-lg">Brend Salomatligi Testi</a>
+  <main>
+    <section class="hero container">
+      <h1>Kichik ustaxonalar va mahalliy brendlar uchun <em>tushunarli</em> dizayn</h1>
+      <div class="hero-foot">
+        <p>Biz uch kishimiz: ikki dizayner va bitta matn yozuvchi. Logotip, brend uslubi va qadoq bilan shugʻullanamiz. Bir vaqtda ikkitadan ortiq loyiha olmaymiz.</p>
+        <a href="#ishlar" class="link-arrow">Ishlarni koʻrish <i class="fa-solid fa-arrow-down"></i></a>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Selected Work Gallery -->
-  <section class="section" id="work">
-    <div class="container">
-      <div class="sec-head">
-        <h2>Tanlangan Loyihalar (2024-2026)</h2>
-      </div>
-
-      <div class="work-grid">
-        <div class="work-card">
-          <div class="work-thumb t1"></div>
-          <div class="work-desc">
-            <span class="category">Brend Identikasi & Qadoq</span>
-            <h3>Atelier Nord — Skandinaviya Keramikasi</h3>
-            <p>100 yillik an'analar va zamonaviy minimalizm uyg'unligidagi rebrending.</p>
+    <section class="section" id="ishlar">
+      <div class="container">
+        <div class="work work-wide">
+          <img src="img/rishton.jpg" alt="Devorga terilgan koʻk-yashil Rishton sopol laganlari" width="960" height="640">
+          <div class="work-text">
+            <p class="work-meta">Brend uslubi · 2025</p>
+            <h2>«Koʻk sir» — Rishtondagi sopol ustaxonasi</h2>
+            <p>Ustaxona onlayn sotuvni boshlayotgan edi, lekin har bir mahsulot rasmi har xil uslubda chiqardi. Logotipni naqshlardan emas, kulolchilik charxining shaklidan oldik, ranglarni esa sirning oʻzidan.</p>
           </div>
         </div>
 
-        <div class="work-card">
-          <div class="work-thumb t2"></div>
-          <div class="work-desc">
-            <span class="category">Raqamli Flagman & E-Commerce</span>
-            <h3>Svanen — Organik Parfyumeriya</h3>
-            <p>Parij va Stokgolm bozorlari uchun immersiv onlayn tajriba.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Interactive Brand Audit Quiz -->
-  <section class="section bg-sand" id="audit">
-    <div class="container">
-      <div class="audit-card">
-        <div class="text-center">
-          <span class="pre-title">Interaktiv Ekspertiza</span>
-          <h2>Brendingiz Qanchalik Kuchli?</h2>
-          <p>3 ta tezkor savolga javob bering va brendingizning raqobatbardoshlik darajasini bilib oling.</p>
-        </div>
-
-        <div class="audit-quiz">
-          <div class="q-item">
-            <label>1. Brendingizning yagona vizual va kommunikatsiya uslubi bormi?</label>
-            <div class="radio-group" id="q1">
-              <button class="quiz-btn active" data-score="10">Ha, to'liq Brandbook mavjud</button>
-              <button class="quiz-btn" data-score="5">Qisman, faqat logo va ranglar</button>
-              <button class="quiz-btn" data-score="2">Yo'q, har xil uslubda</button>
+        <div class="works-row">
+          <div class="work">
+            <img src="img/atir.jpg" alt="Koʻk shisha atir flakoni va matoli purkagich" loading="lazy" width="960" height="640">
+            <div class="work-text">
+              <p class="work-meta">Qadoq · 2025</p>
+              <h3>«Gulnor» atirlari</h3>
+              <p>Samarqanddagi oilaviy atir ishlab chiqaruvchisi. Flakon oʻzgarmadi — faqat yorliq va quti qayta chizildi.</p>
             </div>
           </div>
-
-          <div class="q-item">
-            <label>2. Mijozlar sizni raqobatchilardan nima uchun tanlashini aniq bilasizmi?</label>
-            <div class="radio-group" id="q2">
-              <button class="quiz-btn active" data-score="10">Ha, kuchli va noyob USP mavjud</button>
-              <button class="quiz-btn" data-score="5">Faqat narx bo'yicha raqobatlashamiz</button>
-              <button class="quiz-btn" data-score="2">Aniq ajralib turadigan jihat yo'q</button>
+          <div class="work">
+            <img src="img/atlas.jpg" alt="Ramkaga solingan qizil va koʻk adras matosi" loading="lazy" width="960" height="640">
+            <div class="work-text">
+              <p class="work-meta">Logotip va sayt · 2024</p>
+              <h3>«Adras uyi»</h3>
+              <p>Margʻilonlik toʻquvchilar matosini sotadigan doʻkon. Naqshni logotipga emas, fon sifatida ishlatishni taklif qildik.</p>
             </div>
           </div>
-
-          <div class="quiz-result-panel" id="quizResultBox">
-            <div class="score-display">
-              <span class="score-num" id="totalScore">95%</span>
-              <strong id="scoreStatus">A'lo: Yetakchi Brend Darajasi</strong>
+          <div class="work">
+            <img src="img/qadoq.jpg" alt="Qogʻozga oʻralgan mahsulot" loading="lazy" width="960" height="640">
+            <div class="work-text">
+              <p class="work-meta">Qadoq · 2024</p>
+              <h3>«Mevali» quruq mevalari</h3>
+              <p>Plastik oʻrniga kraft qogʻoz va bitta rangli muhr. Bosma narxi avvalgidan 30% arzonga tushdi.</p>
             </div>
-            <p id="scoreAdvice">Sizning brendingiz mustahkam poydevorga ega. Keyingi qadam — xalqaro miqyosga chiqish va raqamli flagmanni kengaytirish.</p>
-            <button class="btn btn-dark" id="btnBookStrategy">Strategik Sessiyani Belgilash</button>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Footer -->
-  <footer class="nordic-footer">
-    <div class="container footer-grid">
-      <div>
-        <h2>AGENCY. <span class="sub-toxa">Toxa</span></h2>
-        <p>Mukammal tafsilotlar va strategik brend arxitekturasi.</p>
-        <small>© 2026 Toxa (qodirovtoirbektts-jpg). Barcha huquqlar himoyalangan.</small>
+    <section class="section section-paper" id="qanday">
+      <div class="container how-grid">
+        <div>
+          <h2>Qanday ishlaymiz</h2>
+          <p class="muted">Odatdagi loyiha 5–7 hafta davom etadi.</p>
+        </div>
+        <ol class="steps">
+          <li>
+            <h3>Suhbat</h3>
+            <p>Ustaxona yoki doʻkoningizga boramiz, xaridorlaringiz bilan ham gaplashamiz. Brif toʻldirtirmaymiz.</p>
+          </li>
+          <li>
+            <h3>Ikkita yoʻnalish</h3>
+            <p>Oʻnta emas, ikkita variant koʻrsatamiz — har birining nima uchun shundayligini tushuntiramiz.</p>
+          </li>
+          <li>
+            <h3>Ishlab chiqish</h3>
+            <p>Tanlangan yoʻnalish asosida logotip, ranglar, shriftlar, qadoq yoki sayt sahifalari.</p>
+          </li>
+          <li>
+            <h3>Topshirish</h3>
+            <p>Hamma fayllar, bosmaxona uchun tayyor maketlar va 12 sahifalik qoʻllanma. Bir oy bepul savollarga javob beramiz.</p>
+          </li>
+        </ol>
       </div>
-      <div>
-        <h4>Studio</h4>
-        <p>Stokgolm • Toshkent</p>
-        <p>director@toxa-agency.com</p>
+    </section>
+
+    <section class="section" id="test">
+      <div class="container test-grid">
+        <div>
+          <h2>Brendingizga dizayner kerakmi?</h2>
+          <p class="muted">Toʻrtta savol. Javoblarga qarab, nimadan boshlashni maslahat beramiz — baʼzan dizaynerga pul sarflash shart emas.</p>
+        </div>
+        <form class="quiz" id="quiz">
+          <fieldset>
+            <legend>1. Logotipingiz bormi?</legend>
+            <label><input type="radio" name="q1" value="2"> Ha, va u bizga yoqadi</label>
+            <label><input type="radio" name="q1" value="1"> Bor, lekin eskirgan</label>
+            <label><input type="radio" name="q1" value="0"> Yoʻq</label>
+          </fieldset>
+          <fieldset>
+            <legend>2. Instagram, vizitka va qadoq bir xil uslubdami?</legend>
+            <label><input type="radio" name="q2" value="2"> Ha</label>
+            <label><input type="radio" name="q2" value="1"> Qisman</label>
+            <label><input type="radio" name="q2" value="0"> Yoʻq, har biri har xil</label>
+          </fieldset>
+          <fieldset>
+            <legend>3. Xaridor sizni raqobatchidan nima bilan ajratadi?</legend>
+            <label><input type="radio" name="q3" value="2"> Aniq bilamiz va shuni aytamiz</label>
+            <label><input type="radio" name="q3" value="1"> Taxminan bilamiz</label>
+            <label><input type="radio" name="q3" value="0"> Asosan narx bilan</label>
+          </fieldset>
+          <fieldset>
+            <legend>4. Yaqin bir yilda nima rejalashtiryapsiz?</legend>
+            <label><input type="radio" name="q4" value="0"> Yangi mahsulot yoki doʻkon ochish</label>
+            <label><input type="radio" name="q4" value="1"> Onlayn sotuvni boshlash</label>
+            <label><input type="radio" name="q4" value="2"> Hozirgidek davom etish</label>
+          </fieldset>
+          <p class="quiz-hint" id="quizHint">Hamma savolga javob bering.</p>
+          <div class="quiz-result" id="quizResult" hidden>
+            <p class="result-title" id="resultTitle"></p>
+            <p id="resultText"></p>
+          </div>
+        </form>
       </div>
-    </div>
+    </section>
+
+    <section class="section section-paper" id="aloqa">
+      <div class="container contact-grid">
+        <div>
+          <h2>Loyihangiz haqida yozing</h2>
+          <p class="muted">Narx loyihaga qarab: logotip — 8 mln soʻmdan, toʻliq brend uslubi — 18 mln soʻmdan, qadoq — har bir SKU uchun alohida.</p>
+          <p class="next-slot"><i class="fa-regular fa-calendar"></i> Keyingi boʻsh vaqt: <strong id="nextSlot"></strong></p>
+          <ul class="contacts">
+            <li><a href="mailto:salom@nuqta.example">salom@nuqta.example</a></li>
+            <li><a href="https://t.me/" target="_blank" rel="noopener">Telegram</a></li>
+            <li>Toshkent, Shayxontohur tumani</li>
+          </ul>
+        </div>
+        <form class="form" id="contactForm" novalidate>
+          <label>Ismingiz<input type="text" name="name" autocomplete="name"></label>
+          <label>Telefon yoki Telegram<input type="text" name="contact" placeholder="+998 yoki @username"></label>
+          <label>Qisqacha nima kerak<textarea name="about" rows="4" placeholder="Masalan: Buxorodagi choyxona uchun logotip va menyu"></textarea></label>
+          <p class="form-error" id="formError" role="alert"></p>
+          <button class="btn btn-block" type="submit">Yuborish</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>© 2026 NUQTA — oʻylab topilgan studiya, portfolio uchun UI namunasi. Muallif — Toxa.</p>
+    <p>Mijozlar va loyihalar namuna sifatida yozilgan. Fotosuratlar: Wikimedia Commons, <a href="#" id="creditsOpen">mualliflar</a>.</p>
+    <ul class="credits" id="credits" hidden>
+      <li>Rishton sopoli — Q139555801, CC BY-SA 4.0</li>
+      <li>Atir flakoni — Takkk, CC BY-SA 3.0</li>
+      <li>Adras — Panpanchik, CC BY-SA 4.0</li>
+      <li>Qogʻoz qadoq — Tatsuo Yamashita, CC BY 2.0</li>
+    </ul>
   </footer>
 
-  <div class="toast-nordic" id="nordicToast">Xabar</div>
-
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="app.js"></script>
 </body>
 </html>
